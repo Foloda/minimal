@@ -166,13 +166,21 @@ img {
 }
 
 /* for body elements */
-/* .split-section {
+.split-section {
   display: flex;
   align-items: center;
   justify-content: space-between;
   gap: 48px;
 }
-
+.split-section-content {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 16px;
+}
+.split-section-content .section-btn {
+  margin-top: 16px;
+}
 .split-section-content,
 .split-section-illustration {
   flex: 1;
@@ -182,4 +190,4 @@ img {
   display: block;
   max-width: 100%;
   height: auto;
-} */
+}
