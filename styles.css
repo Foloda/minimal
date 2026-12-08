@@ -97,6 +97,7 @@ img {
 }
 .section-description {
   font-size: 16px;
+  font-weight: 400;
   line-height: 24px;
   color: var(--p-color);
 }
@@ -154,6 +155,18 @@ img {
   gap: 8px;
   text-align: center;
 }
+.card-title {
+  font-size: 28px;
+  font-weight: 700;
+  line-height: 36px;
+  color: var(--title-color);
+}
+.card-description {
+  font-size: 14px;
+  font-weight: 500;
+  line-height: 20px;
+  color: var(--p-color);
+}
 .community-card-text {
   display: flex;
   flex-direction: column;
@@ -166,6 +179,11 @@ img {
 }
 
 /* for body elements */
+.body {
+  display: flex;
+  flex-direction: column;
+  gap: 48px;
+}
 .split-section {
   display: flex;
   align-items: center;
@@ -190,4 +208,27 @@ img {
   display: block;
   max-width: 100%;
   height: auto;
+}
+.achievements {
+  background-color: var(--bg-color);
+  padding-block: 64px;
+}
+.achievements .section-text {
+  align-items: flex-start;
+}
+.grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  grid-template-rows: 1fr 1fr;
+  column-gap: 30px;
+  row-gap: 40px;
+}
+.achievements-card {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+}
+
+.achievements span {
+  color: var(--primary-color);
 }
