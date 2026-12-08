@@ -9,6 +9,7 @@
   --title-color: #4d4d4d;
   --p-color: #717171;
   --text-color: #ffffff;
+  --associacion-color: #89939e;
   --bg-color: #f5f7fa;
   --bg-footer-color: #263238;
   --links-color: #18191f;
@@ -230,5 +231,43 @@ img {
 }
 
 .achievements span {
+  color: var(--primary-color);
+}
+.customers {
+  gap: 78px;
+  padding-block: 32px;
+  background-color: var(--bg-color);
+}
+.customers-img {
+  flex: none;
+  width: 326px;
+  height: 326px;
+}
+.customers-img img {
+  width: 100%;
+  height: auto;
+}
+.customers-name {
+  color: var(--primary-color);
+  font-size: 20px;
+  font-weight: 600;
+  line-height: 28px;
+}
+.association {
+  color: var(--associacion-color);
+}
+.customers-frame {
+  display: flex;
+  align-items: center;
+  gap: 32px;
+}
+.customers-logo-frame {
+  gap: 41px;
+}
+.customers-btn {
+  font-size: 20px;
+  font-weight: 500;
+  padding: 8px;
+  text-decoration: none;
   color: var(--primary-color);
 }
