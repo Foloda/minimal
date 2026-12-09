@@ -178,8 +178,6 @@ img {
   width: 65px;
   height: 56px;
 }
-
-/* for body elements */
 .body {
   display: flex;
   flex-direction: column;
@@ -215,7 +213,7 @@ img {
   padding-block: 64px;
 }
 .achievements .section-text {
-  align-items: flex-start;
+  text-align: start;
 }
 .grid {
   display: grid;
@@ -265,9 +263,55 @@ img {
   gap: 41px;
 }
 .customers-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
   font-size: 20px;
   font-weight: 500;
   padding: 8px;
   text-decoration: none;
   color: var(--primary-color);
+}
+.arrow-right {
+  width: 15px;
+  height: 8px;
+}
+.community-updates {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+.community-updates .section-description {
+  max-width: 628px;
+  margin-inline: auto;
+}
+.community-updates-cards {
+  display: flex;
+  justify-content: space-between;
+}
+.community-updates-card {
+  width: 368px;
+}
+.community-updates-card-text {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 16px;
+  padding: 16px;
+  margin-top: -96px;
+  position: relative;
+  z-index: 1;
+  text-align: center;
+  background-color: var(--bg-color);
+  box-shadow: 0 2px 4px var(--box-shadow);
+}
+.community-updates-title {
+  font-size: 20px;
+  font-weight: 600;
+  line-height: 28px;
+  color: var(--p-color);
+}
+.community-updates-card img {
+  display: block;
+  width: 100%;
 }
