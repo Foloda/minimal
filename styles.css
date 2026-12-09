@@ -9,7 +9,7 @@
   --title-color: #4d4d4d;
   --p-color: #717171;
   --text-color: #ffffff;
-  --associacion-color: #89939e;
+  --association-color: #89939e;
   --bg-color: #f5f7fa;
   --bg-footer-color: #263238;
   --links-color: #18191f;
@@ -21,19 +21,20 @@ body {
 img {
   display: block;
 }
-.container {
+/* add this to header and main if you want */
+/* .container {
   max-width: 1440px;
   margin-inline: auto;
-}
+} */
 .section {
-  padding-inline: 144px;
+  padding-inline: max(144px, (100% - 1152px) / 2);
 }
 .header {
   background-color: var(--bg-color);
   display: flex;
   justify-content: space-between;
   align-items: center;
-  padding: 30px;
+  padding: 30px max(144px, (100% - 1152px) / 2);
 }
 .nav-links {
   display: inline-flex;
@@ -63,6 +64,11 @@ img {
   color: var(--text-color);
   border-radius: 6px;
   background-color: var(--primary-color);
+}
+main {
+  display: flex;
+  flex-direction: column;
+  gap: 48px;
 }
 .home {
   display: grid;
@@ -291,11 +297,16 @@ img {
 }
 .community-updates-card {
   width: 368px;
+  display: flex;
+  flex-direction: column;
+  box-shadow: 0 2px 16px var(--box-shadow);
 }
 .community-updates-card-text {
   display: flex;
   flex-direction: column;
+  justify-content: space-between;
   align-items: center;
+  flex: 1;
   gap: 16px;
   padding: 16px;
   margin-top: -96px;
@@ -303,7 +314,6 @@ img {
   z-index: 1;
   text-align: center;
   background-color: var(--bg-color);
-  box-shadow: 0 2px 4px var(--box-shadow);
 }
 .community-updates-title {
   font-size: 20px;
@@ -311,7 +321,8 @@ img {
   line-height: 28px;
   color: var(--p-color);
 }
-.community-updates-card img {
+.community-updates-card > img {
   display: block;
   width: 100%;
+  border-radius: 8px;
 }
