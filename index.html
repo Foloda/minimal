@@ -17,11 +17,16 @@
       <div class="logo" aria-label="page logo">
         <img src="assets/logo/logo-dark.svg" alt="Nexcent logo" />
       </div>
-      <input type="checkbox" id="menu-toggle" class="menu-toggle" />
+      <input
+        type="checkbox"
+        id="menu-toggle"
+        class="menu-toggle"
+        aria-label="Toggle navigation menu"
+      />
       <label for="menu-toggle" class="burger" aria-label="Toggle menu">
         <span></span>
       </label>
-      <nav class="nav-links">
+      <nav class="nav-links" aria-label="Main navigation">
         <a href="#home">Home</a>
         <a href="#service">Service</a>
         <a href="#feature">Feature</a>
@@ -51,7 +56,12 @@
               </p>
             </div>
             <div class="button">
-              <a class="section-btn btn" href="#registr">Register</a>
+              <a
+                class="section-btn btn"
+                href="#registr"
+                aria-label="Register now"
+                >Register</a
+              >
             </div>
           </div>
           <div class="hero-img">
@@ -187,7 +197,12 @@
               Etiam quis massa pulvinar, aliquam quam vitae, tempus sem. Donec
               elementum pulvinar odio.
             </p>
-            <a class="section-btn btn" href="#">Learn more</a>
+            <a
+              class="section-btn btn"
+              href="#"
+              aria-label="Learn more about three years at Pixelgrade"
+              >Learn more</a
+            >
           </div>
         </section>
         <section class="achievements section split-section">
@@ -259,7 +274,12 @@
               Etiam quis massa pulvinar, aliquam quam vitae, tempus sem. Donec
               elementum pulvinar odio.
             </p>
-            <a class="section-btn btn" href="#">Learn more</a>
+            <a
+              class="section-btn btn"
+              href="#"
+              aria-label="Learn more about designing a site footer"
+              >Learn more</a
+            >
           </div>
         </section>
         <section class="customers section split-section">
@@ -324,7 +344,10 @@
                 </div>
               </div>
               <div>
-                <a class="customers-btn" href="#"
+                <a
+                  class="customers-btn"
+                  href="#"
+                  aria-label="Meet all customers"
                   >Meet all customers
                   <span class="arrow-right"
                     ><img
@@ -359,6 +382,7 @@
                   class="customers-btn"
                   href="https://www.youtube.com/"
                   target="_blank"
+                  aria-label="Read more: Creating Streamlined Safeguarding Processes with OneRen (opens in a new tab)"
                   >Read more
                   <span class="arrow-right"
                     ><img
@@ -377,7 +401,10 @@
                   What are your safeguarding responsibilities and how can you
                   manage them?
                 </h3>
-                <a class="customers-btn" href="#"
+                <a
+                  class="customers-btn"
+                  href="#"
+                  aria-label="Read more: What are your safeguarding responsibilities and how can you manage them?"
                   >Read more
                   <span class="arrow-right"
                     ><img
@@ -395,7 +422,10 @@
                 <h3 class="community-updates-title">
                   Revamping the Membership Model with Triathlon Australia
                 </h3>
-                <a class="customers-btn" href="#"
+                <a
+                  class="customers-btn"
+                  href="#"
+                  aria-label="Read more: Revamping the Membership Model with Triathlon Australia"
                   >Read more
                   <span class="arrow-right"
                     ><img
@@ -415,7 +445,7 @@
           Pellentesque suscipit <br />
           fringilla libero eu.
         </h2>
-        <a class="demo-btn" href="#"
+        <a class="demo-btn" href="#" aria-label="Get a demo"
           >Get a Demo
           <span class="arrow-right"
             ><img
@@ -432,56 +462,78 @@
             <p class="footer-text">Copyright &copy; 2020 Nexcent ltd.</p>
             <p class="footer-text">All rights reserved</p>
           </div>
-          <div class="social-links">
-            <a href="https://www.instagram.com/" target="_blank"
+          <nav class="social-links" aria-label="Social media">
+            <a
+              href="https://www.instagram.com/"
+              target="_blank"
+              aria-label="Instagram (opens in a new tab)"
               ><img
                 src="assets/footer-social/instagram-icon.svg"
                 alt="Instagram"
             /></a>
-            <a href="#" target="_blank"
+            <a
+              href="#"
+              target="_blank"
+              aria-label="Dribbble (opens in a new tab)"
               ><img src="assets/footer-social/social-Icons.svg" alt="Dribbble"
             /></a>
-            <a href="https://x.com/" target="_blank"
+            <a
+              href="https://x.com/"
+              target="_blank"
+              aria-label="Twitter (opens in a new tab)"
               ><img src="assets/footer-social/twitter-icon.svg" alt="Twitter"
             /></a>
-            <a href="https://www.youtube.com/" target="_blank"
+            <a
+              href="https://www.youtube.com/"
+              target="_blank"
+              aria-label="YouTube (opens in a new tab)"
               ><img src="assets/footer-social/youtube-icon.svg" alt="YouTube"
             /></a>
-          </div>
+          </nav>
         </div>
         <div class="footer-links">
           <div class="links-col">
             <h3 class="links-col-title">Company</h3>
-            <div class="links-col-link">
+            <nav class="links-col-link" aria-label="Company links">
               <a href="#">About us</a>
               <a href="#">Blog</a>
               <a href="#">Contact us</a>
               <a href="#">Pricing</a>
               <a href="#">Testimonials</a>
-            </div>
+            </nav>
           </div>
           <div class="links-col">
             <h3 class="links-col-title">Support</h3>
-            <div class="links-col-link">
+            <nav class="links-col-link" aria-label="Support links">
               <a href="#">Help center</a>
               <a href="#">Terms of service</a>
               <a href="#">Legal</a>
               <a href="#">Privacy policy</a>
               <a href="#">Status</a>
-            </div>
+            </nav>
           </div>
           <div class="links-col">
             <h3 class="links-col-title">Stay up to date</h3>
-            <form class="email-form" action="#" method="POST">
+            <form
+              class="email-form"
+              action="#"
+              method="POST"
+              aria-label="Newsletter signup"
+            >
               <input
                 class="email-box"
                 type="email"
                 name="email"
                 id="email"
                 placeholder="Your email address"
+                aria-label="Your email address"
                 required
               />
-              <button class="send-email" type="submit"></button>
+              <button
+                class="send-email"
+                type="submit"
+                aria-label="Subscribe"
+              ></button>
             </form>
           </div>
         </div>
