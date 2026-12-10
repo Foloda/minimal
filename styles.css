@@ -51,7 +51,7 @@ img {
 .nav-links a:hover {
   color: var(--primary-color);
 }
-/* burger menu: hidden on desktop, shown on tablet and phones */
+
 .menu-toggle,
 .burger {
   display: none;
@@ -491,9 +491,9 @@ main {
   box-sizing: border-box;
   width: 100%;
   height: 40px;
-  padding: 0 42px 0 15px; /* extra right padding so text doesn't overlap the icon */
+  padding: 0 42px 0 15px;
   font-size: 14px;
-  font-weight: 400; /* removed "px" — font-weight is unitless */
+  font-weight: 400;
   line-height: 20px;
   border-radius: 8px;
   color: var(--input-text);
@@ -547,16 +547,6 @@ main {
   }
 }
 
-/* =========================================================
-   RESPONSIVE
-   Desktop .............. 1281px and up (base styles above)
-   Small laptop ......... 1025px – 1280px
-   Tablet ............... 641px  – 1024px
-   Phone ................ 0      – 640px
-   Burger menu .......... 0      – 1024px (tablet + phone)
-   ========================================================= */
-
-/* ================= SMALL LAPTOP (1025px – 1280px) ================= */
 @media (min-width: 1025px) and (max-width: 1280px) {
   .section,
   .header,
@@ -612,7 +602,6 @@ main {
   }
 }
 
-/* ================= BURGER MENU (0 – 1024px) ================= */
 @media (max-width: 1024px) {
   .header {
     position: relative;
@@ -627,7 +616,6 @@ main {
     flex-shrink: 0;
   }
 
-  /* checkbox stays focusable for keyboard users, but invisible */
   .menu-toggle {
     display: block;
     position: absolute;
@@ -674,7 +662,6 @@ main {
     top: 7px;
   }
 
-  /* burger turns into an X when open */
   .menu-toggle:checked + .burger span {
     background-color: transparent;
   }
@@ -690,7 +677,6 @@ main {
     border-radius: 4px;
   }
 
-  /* dropdown panel with the links */
   .nav-links {
     position: absolute;
     top: 100%;
@@ -718,7 +704,6 @@ main {
   }
 }
 
-/* ================= TABLET (641px – 1024px) ================= */
 @media (min-width: 641px) and (max-width: 1024px) {
   .section,
   .header,
@@ -816,7 +801,6 @@ main {
   }
 }
 
-/* ================= PHONE (0 – 640px) ================= */
 @media (max-width: 640px) {
   .section,
   .header,
@@ -830,7 +814,6 @@ main {
     gap: 40px;
   }
 
-  /* header */
   .header {
     padding-block: 16px;
   }
@@ -842,7 +825,6 @@ main {
     padding: 8px 12px;
   }
 
-  /* hero */
   .hero {
     flex-direction: column;
     gap: 32px;
@@ -875,14 +857,12 @@ main {
     line-height: 30px;
   }
 
-  /* clients */
   .clients-logos {
     flex-wrap: wrap;
     justify-content: center;
     gap: 24px 32px;
   }
 
-  /* community */
   .community-cards {
     flex-direction: column;
     gap: 24px;
@@ -892,7 +872,6 @@ main {
     padding: 24px 20px;
   }
 
-  /* split sections */
   .split-section {
     flex-direction: column;
     gap: 32px;
@@ -902,7 +881,6 @@ main {
     align-items: center;
   }
 
-  /* achievements */
   .achievements {
     padding-block: 48px;
   }
@@ -916,7 +894,6 @@ main {
     justify-content: center;
   }
 
-  /* customers */
   .customers {
     gap: 32px;
   }
@@ -939,7 +916,6 @@ main {
     font-size: 18px;
   }
 
-  /* community updates */
   .community-updates-cards {
     flex-direction: column;
     gap: 40px;
@@ -952,7 +928,6 @@ main {
     line-height: 26px;
   }
 
-  /* footer */
   .footer-title {
     font-size: 32px;
     line-height: 40px;
