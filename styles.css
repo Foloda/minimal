@@ -15,6 +15,8 @@
   --links-color: #18191f;
   --box-shadow: rgba(171, 190, 209, 0.2);
   --box-com-shadow: rgba(171, 190, 209, 0.4);
+  --input-text: #d9dbe1;
+  --input-bg: #515b60;
 }
 body {
   font-family: "Inter", sans-serif;
@@ -284,9 +286,39 @@ main {
   cursor: pointer;
 }
 .arrow-right {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
   width: 15px;
   height: 8px;
 }
+
+.arrow-right img {
+  display: block;
+  width: 100%;
+  height: 100%;
+}
+
+.customers-btn:hover .arrow-right {
+  transform: translateX(3px);
+  transition: transform 0.2s ease;
+}
+
+.customers-btn.is-going .arrow-right {
+  animation: arrowExitRight 0.4s cubic-bezier(0.22, 1, 0.36, 1) forwards;
+}
+
+@keyframes arrowExitRight {
+  0% {
+    transform: translateX(0);
+    opacity: 1;
+  }
+  100% {
+    transform: translateX(18px);
+    opacity: 0;
+  }
+}
+
 .community-updates {
   display: flex;
   flex-direction: column;
@@ -425,4 +457,69 @@ main {
   font-size: 14px;
   font-weight: 400;
   line-height: 20px;
+}
+
+.email-form {
+  position: relative;
+  width: 255px;
+}
+
+.email-box {
+  box-sizing: border-box;
+  width: 100%;
+  height: 40px;
+  padding: 0 42px 0 15px; /* extra right padding so text doesn't overlap the icon */
+  font-size: 14px;
+  font-weight: 400; /* removed "px" — font-weight is unitless */
+  line-height: 20px;
+  border-radius: 8px;
+  color: var(--input-text);
+  background-color: var(--input-bg);
+  border: none;
+}
+
+.email-box::placeholder {
+  color: var(--input-text);
+}
+
+.email-box:focus {
+  outline: none;
+  box-shadow: 0 2px 6px var(--box-shadow);
+}
+.send-email {
+  position: absolute;
+  right: 12px;
+  top: 50%;
+  transform: translateY(-50%);
+  width: 18px;
+  height: 18px;
+  background: url(assets/footer-social/send.svg) no-repeat center / contain;
+  border: none;
+  cursor: pointer;
+  transition:
+    transform 0.2s ease,
+    opacity 0.2s ease;
+}
+
+.send-email:hover {
+  transform: translate(3px, calc(-50% - 2px));
+}
+
+.send-email:active {
+  animation: flyRight 0.55s cubic-bezier(0.22, 1, 0.36, 1) forwards;
+}
+
+@keyframes flyRight {
+  0% {
+    transform: translate(0, -50%) scale(1);
+    opacity: 1;
+  }
+  25% {
+    transform: translate(-4px, -50%) scale(0.95);
+    opacity: 1;
+  }
+  100% {
+    transform: translate(48px, calc(-50% - 6px)) scale(0.85);
+    opacity: 0;
+  }
 }
