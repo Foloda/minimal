@@ -3,29 +3,36 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <link rel="stylesheet" href="styles.css" />
+    <meta
+      name="description"
+      content="Nexcent – membership management software for organisations, associations, clubs and groups."
+    />
+    <title>Minimal</title>
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link
-      href="https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap"
       rel="stylesheet"
+      href="https://fonts.googleapis.com/css2?family=Inter:opsz,wght@14..32,400..700&display=swap"
     />
-    <title>Minimal</title>
+    <link rel="stylesheet" href="styles.css" />
   </head>
   <body>
-    <header class="header">
-      <div class="logo" aria-label="page logo">
-        <img src="assets/logo/logo-dark.svg" alt="Nexcent logo" />
-      </div>
+    <header class="header page-pad">
+      <a class="logo" href="#home">
+        <img
+          src="assets/logo/logo-dark.svg"
+          alt="Nexcent"
+          width="155"
+          height="24"
+        />
+      </a>
       <input
         type="checkbox"
         id="menu-toggle"
         class="menu-toggle"
         aria-label="Toggle navigation menu"
       />
-      <label for="menu-toggle" class="burger" aria-label="Toggle menu">
-        <span></span>
-      </label>
+      <label for="menu-toggle" class="burger"><span></span></label>
       <nav class="nav-links" aria-label="Main navigation">
         <a href="#home">Home</a>
         <a href="#service">Service</a>
@@ -35,505 +42,405 @@
         <a href="#faq">FAQ</a>
       </nav>
       <div class="header-btn">
-        <a class="login btn" href="#login">Login</a>
-        <a class="signup btn" href="#signup">Sign up</a>
+        <a class="btn login" href="#login">Login</a>
+        <a class="btn signup" href="#signup">Sign up</a>
       </div>
     </header>
 
     <main>
-      <!-- home -->
-      <section class="home">
-        <!-- hero -->
-        <section class="hero section">
-          <div class="hero-left">
-            <div class="hero-text">
-              <h1 class="hero-title">
-                Lessons and insights <span>from 8 years</span>
-              </h1>
-              <p class="section-description">
-                Where to grow your business as a photographer: site or social
-                media?
-              </p>
-            </div>
-            <div class="button">
-              <a
-                class="section-btn btn"
-                href="#registr"
-                aria-label="Register now"
-                >Register</a
-              >
-            </div>
-          </div>
-          <div class="hero-img">
-            <img
-              src="assets/hero_section/hero-illustration.svg"
-              alt="Illustration of business growth and insights"
-            />
-          </div>
-        </section>
-        <!-- clients -->
-        <section class="clients section">
-          <div class="section-text">
-            <h2 class="section-title">Our Clients</h2>
+      <section class="hero page-pad" id="home">
+        <div class="hero-left">
+          <div class="hero-text">
+            <h1 class="hero-title">
+              Lessons and insights <span>from 8 years</span>
+            </h1>
             <p class="section-description">
-              We have been working with some Fortune 500+ clients
+              Where to grow your business as a photographer: site or social
+              media?
             </p>
           </div>
-          <div class="clients-logos">
-            <div class="client-logo">
-              <img
-                src="assets/clients_logo/Logo.svg"
-                alt="Client company logo"
-              />
-            </div>
-            <div class="client-logo">
-              <img
-                src="assets/clients_logo/Logo-1.svg"
-                alt="Client company logo"
-              />
-            </div>
-            <div class="client-logo">
-              <img
-                src="assets/clients_logo/Logo-2.svg"
-                alt="Client company logo"
-              />
-            </div>
-            <div class="client-logo">
-              <img
-                src="assets/clients_logo/Logo-3.svg"
-                alt="Client company logo"
-              />
-            </div>
-            <div class="client-logo">
-              <img
-                src="assets/clients_logo/Logo-4.svg"
-                alt="Client company logo"
-              />
-            </div>
-            <div class="client-logo">
-              <img
-                src="assets/clients_logo/Logo-5.svg"
-                alt="Client company logo"
-              />
-            </div>
-            <div class="client-logo">
-              <img
-                src="assets/clients_logo/Logo-6.svg"
-                alt="Client company logo"
-              />
-            </div>
-          </div>
-        </section>
-        <!-- community -->
-        <section class="community section">
-          <div class="section-text">
-            <h2 class="section-title">
-              Manage your entire community <br />
-              in a single system
-            </h2>
-            <p class="section-description">Who is Nexcent suitable for?</p>
-          </div>
-          <div class="community-cards">
-            <article class="community-card">
-              <div class="community-card-text">
-                <img
-                  src="assets/community/membership-icon.svg"
-                  alt="Membership organisations icon"
-                />
-                <h3 class="card-title">Membership Organisations</h3>
-              </div>
-              <p class="card-description">
-                Our membership management software provides full automation of
-                membership renewals and payments
-              </p>
-            </article>
-            <article class="community-card">
-              <div class="community-card-text">
-                <img
-                  src="assets/community/national-assistens-icon.svg"
-                  alt="National associations icon"
-                />
-                <h3 class="card-title">National Associations</h3>
-              </div>
-              <p class="card-description">
-                Our membership management software provides full automation of
-                membership renewals and payments
-              </p>
-            </article>
-            <article class="community-card">
-              <div class="community-card-text">
-                <img
-                  src="assets/community/clubs-and-groups-icon.svg"
-                  alt="Clubs and groups icon"
-                />
-                <h3 class="card-title">Clubs And Groups</h3>
-              </div>
-              <p class="card-description">
-                Our membership management software provides full automation of
-                membership renewals and payments
-              </p>
-            </article>
-          </div>
-        </section>
+          <a class="btn-primary" href="#register">Register</a>
+        </div>
+        <div class="hero-img">
+          <img
+            src="assets/hero_section/hero-illustration.svg"
+            alt="Illustration of business growth and insights"
+            width="391"
+            height="407"
+            fetchpriority="high"
+          />
+        </div>
       </section>
-      <!-- body -->
-      <section class="body">
-        <section class="unlock section split-section">
-          <div class="split-section-illustration">
+
+      <section class="clients page-pad stack" id="service">
+        <div class="section-text">
+          <h2 class="section-title">Our Clients</h2>
+          <p class="section-description">
+            We have been working with some Fortune 500+ clients
+          </p>
+        </div>
+        <div class="clients-logos">
+          <img src="assets/clients_logo/Logo.svg" alt="Client logo" width="48" height="48" />
+          <img src="assets/clients_logo/Logo-1.svg" alt="Client logo" width="48" height="48" />
+          <img src="assets/clients_logo/Logo-2.svg" alt="Client logo" width="55" height="48" />
+          <img src="assets/clients_logo/Logo-3.svg" alt="Client logo" width="48" height="48" />
+          <img src="assets/clients_logo/Logo-4.svg" alt="Client logo" width="48" height="48" />
+          <img src="assets/clients_logo/Logo-5.svg" alt="Client logo" width="52" height="48" />
+          <img src="assets/clients_logo/Logo-6.svg" alt="Client logo" width="55" height="48" />
+        </div>
+      </section>
+
+      <section class="community page-pad stack" id="feature">
+        <div class="section-text">
+          <h2 class="section-title">
+            Manage your entire community <br />
+            in a single system
+          </h2>
+          <p class="section-description">Who is Nexcent suitable for?</p>
+        </div>
+        <div class="cards">
+          <article class="card community-card">
             <img
-              src="assets/body/mobile-illustration.svg"
-              alt="Mobile app illustration"
+              src="assets/community/membership-icon.svg"
+              alt=""
+              width="65"
+              height="56"
+              loading="lazy"
             />
-          </div>
-          <div class="split-section-content">
-            <h2 class="section-title">
-              The unseen of spending three years at Pixelgrade
-            </h2>
-            <p class="section-description">
-              Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed sit
-              amet justo ipsum. Sed accumsan quam vitae est varius fringilla.
-              Pellentesque placerat vestibulum lorem sed porta. Nullam mattis
-              tristique iaculis. Nullam pulvinar sit amet risus pretium auctor.
-              Etiam quis massa pulvinar, aliquam quam vitae, tempus sem. Donec
-              elementum pulvinar odio.
+            <h3 class="card-title">Membership Organisations</h3>
+            <p class="card-description">
+              Our membership management software provides full automation of
+              membership renewals and payments
             </p>
-            <a
-              class="section-btn btn"
-              href="#"
-              aria-label="Learn more about three years at Pixelgrade"
-              >Learn more</a
-            >
-          </div>
-        </section>
-        <section class="achievements section split-section">
-          <div class="section-text">
-            <h2 class="section-title">
-              Helping a local <br />
-              <span>business reinvent itself</span>
-            </h2>
-            <p class="section-description">
-              We reached here with our hard work and dedication
-            </p>
-          </div>
-          <div class="grid">
-            <div class="achievements-card">
-              <img
-                src="assets/achievements/members-icon.svg"
-                alt="Members icon"
-              />
-              <div>
-                <h3 class="card-title">2,245,341</h3>
-                <p class="section-description">Members</p>
-              </div>
-            </div>
-            <div class="achievements-card">
-              <img src="assets/achievements/clubs-icon.svg" alt="Clubs icon" />
-              <div>
-                <h3 class="card-title">46,328</h3>
-                <p class="section-description">Clubs</p>
-              </div>
-            </div>
-            <div class="achievements-card">
-              <img
-                src="assets/achievements/events-icon.svg"
-                alt="Event bookings icon"
-              />
-              <div>
-                <h3 class="card-title">828,867</h3>
-                <p class="section-description">Event Bookings</p>
-              </div>
-            </div>
-            <div class="achievements-card">
-              <img
-                src="assets/achievements/payment-icon.svg"
-                alt="Payments icon"
-              />
-              <div>
-                <h3 class="card-title">1,926,436</h3>
-                <p class="section-description">Payments</p>
-              </div>
-            </div>
-          </div>
-        </section>
-        <section class="calendar section split-section">
-          <div class="split-section-illustration">
+          </article>
+          <article class="card community-card">
             <img
-              src="assets/calendar/calender-illustration.svg"
-              alt="Calendar illustration"
+              src="assets/community/national-assistens-icon.svg"
+              alt=""
+              width="65"
+              height="56"
+              loading="lazy"
             />
-          </div>
-          <div class="split-section-content">
-            <h2 class="section-title">
-              How to design your site footer like we did
-            </h2>
-            <p class="section-description">
-              Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed sit
-              amet justo ipsum. Sed accumsan quam vitae est varius fringilla.
-              Pellentesque placerat vestibulum lorem sed porta. Nullam mattis
-              tristique iaculis. Nullam pulvinar sit amet risus pretium auctor.
-              Etiam quis massa pulvinar, aliquam quam vitae, tempus sem. Donec
-              elementum pulvinar odio.
+            <h3 class="card-title">National Associations</h3>
+            <p class="card-description">
+              Our membership management software provides full automation of
+              membership renewals and payments
             </p>
-            <a
-              class="section-btn btn"
-              href="#"
-              aria-label="Learn more about designing a site footer"
-              >Learn more</a
-            >
-          </div>
-        </section>
-        <section class="customers section split-section">
-          <div class="split-section-illustration customers-img">
-            <img src="assets/tesla-picture.svg" alt="Tesla car" />
-          </div>
-          <div class="split-section-content">
-            <p class="section-description">
-              Maecenas dignissim justo eget nulla rutrum molestie. Maecenas
-              lobortis sem dui, vel rutrum risus tincidunt ullamcorper. Proin eu
-              enim metus. Vivamus sed libero ornare, tristique quam in, gravida
-              enim. Nullam ut molestie arcu, at hendrerit elit. Morbi laoreet
-              elit at ligula molestie, nec molestie mi blandit. Suspendisse
-              cursus tellus sed augue ultrices, quis tristique nulla sodales.
-              Suspendisse eget lorem eu turpis vestibulum pretium. Suspendisse
-              potenti. Quisque malesuada enim sapien, vitae placerat ante
-              feugiat eget. Quisque vulputate odio neque, eget efficitur libero
-              condimentum id. Curabitur id nibh id sem dignissim finibus ac sit
-              amet magna.
+          </article>
+          <article class="card community-card">
+            <img
+              src="assets/community/clubs-and-groups-icon.svg"
+              alt=""
+              width="65"
+              height="56"
+              loading="lazy"
+            />
+            <h3 class="card-title">Clubs And Groups</h3>
+            <p class="card-description">
+              Our membership management software provides full automation of
+              membership renewals and payments
             </p>
-            <p class="customers-name">Tim Smith</p>
-            <p class="section-description association">
-              British Dragon Boat Racing Association
-            </p>
-            <div class="customers-frame">
-              <div class="customers-logo-frame clients-logos">
-                <div class="client-logo">
-                  <img
-                    src="assets/clients_logo/Logo.svg"
-                    alt="Client company logo"
-                  />
-                </div>
-                <div class="client-logo">
-                  <img
-                    src="assets/clients_logo/Logo-1.svg"
-                    alt="Client company logo"
-                  />
-                </div>
-                <div class="client-logo">
-                  <img
-                    src="assets/clients_logo/Logo-2.svg"
-                    alt="Client company logo"
-                  />
-                </div>
-                <div class="client-logo">
-                  <img
-                    src="assets/clients_logo/Logo-3.svg"
-                    alt="Client company logo"
-                  />
-                </div>
-                <div class="client-logo">
-                  <img
-                    src="assets/clients_logo/Logo-4.svg"
-                    alt="Client company logo"
-                  />
-                </div>
-                <div class="client-logo">
-                  <img
-                    src="assets/clients_logo/Logo-5.svg"
-                    alt="Client company logo"
-                  />
-                </div>
-              </div>
-              <div>
-                <a
-                  class="customers-btn"
-                  href="#"
-                  aria-label="Meet all customers"
-                  >Meet all customers
-                  <span class="arrow-right"
-                    ><img
-                      src="assets/Right.svg"
-                      alt="Arrow pointing right" /></span
-                ></a>
-              </div>
+          </article>
+        </div>
+      </section>
+
+      <section class="split page-pad">
+        <div class="split-img">
+          <img
+            src="assets/body/mobile-illustration.svg"
+            alt="Mobile app illustration"
+            width="442"
+            height="433"
+            loading="lazy"
+          />
+        </div>
+        <div class="split-content">
+          <h2 class="section-title">
+            The unseen of spending three years at Pixelgrade
+          </h2>
+          <p class="section-description">
+            Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed sit
+            amet justo ipsum. Sed accumsan quam vitae est varius fringilla.
+            Pellentesque placerat vestibulum lorem sed porta. Nullam mattis
+            tristique iaculis. Nullam pulvinar sit amet risus pretium auctor.
+            Etiam quis massa pulvinar, aliquam quam vitae, tempus sem. Donec
+            elementum pulvinar odio.
+          </p>
+          <a
+            class="btn-primary"
+            href="#"
+            aria-label="Learn more about three years at Pixelgrade"
+            >Learn more</a
+          >
+        </div>
+      </section>
+
+      <section class="achievements split page-pad tinted">
+        <div class="section-text">
+          <h2 class="section-title">
+            Helping a local <br />
+            <span>business reinvent itself</span>
+          </h2>
+          <p class="section-description">
+            We reached here with our hard work and dedication
+          </p>
+        </div>
+        <div class="grid">
+          <div class="achievement">
+            <img src="assets/achievements/members-icon.svg" alt="" width="48" height="48" loading="lazy" />
+            <div>
+              <p class="card-title">2,245,341</p>
+              <p class="section-description">Members</p>
             </div>
           </div>
-        </section>
-        <section class="community-updates section">
-          <div class="section-text">
-            <h2 class="section-title">Caring is the new marketing</h2>
-            <p class="section-description">
-              The Nexcent blog is the best place to read about the latest
-              membership insights, trends and more. See who's joining the
-              community, read about how our community are increasing their
-              membership income and lot's more.​
-            </p>
+          <div class="achievement">
+            <img src="assets/achievements/clubs-icon.svg" alt="" width="48" height="48" loading="lazy" />
+            <div>
+              <p class="card-title">46,328</p>
+              <p class="section-description">Clubs</p>
+            </div>
           </div>
-          <div class="community-updates-cards">
-            <article class="community-updates-card">
-              <img
-                src="assets/community-updates/image-18.svg"
-                alt="Blog post image: safeguarding processes with OneRen"
-              />
-              <div class="community-updates-card-text">
-                <h3 class="community-updates-title">
-                  Creating Streamlined Safeguarding Processes with OneRen
-                </h3>
-                <a
-                  class="customers-btn"
-                  href="https://www.youtube.com/"
-                  target="_blank"
-                  aria-label="Read more: Creating Streamlined Safeguarding Processes with OneRen (opens in a new tab)"
-                  >Read more
-                  <span class="arrow-right"
-                    ><img
-                      src="assets/Right.svg"
-                      alt="Arrow pointing right" /></span
-                ></a>
-              </div>
-            </article>
-            <article class="community-updates-card">
-              <img
-                src="assets/community-updates/image-19.svg"
-                alt="Blog post image: safeguarding responsibilities"
-              />
-              <div class="community-updates-card-text">
-                <h3 class="community-updates-title">
-                  What are your safeguarding responsibilities and how can you
-                  manage them?
-                </h3>
-                <a
-                  class="customers-btn"
-                  href="#"
-                  aria-label="Read more: What are your safeguarding responsibilities and how can you manage them?"
-                  >Read more
-                  <span class="arrow-right"
-                    ><img
-                      src="assets/Right.svg"
-                      alt="Arrow pointing right" /></span
-                ></a>
-              </div>
-            </article>
-            <article class="community-updates-card">
-              <img
-                src="assets/community-updates/image-20.svg"
-                alt="Blog post image: Triathlon Australia membership model"
-              />
-              <div class="community-updates-card-text">
-                <h3 class="community-updates-title">
-                  Revamping the Membership Model with Triathlon Australia
-                </h3>
-                <a
-                  class="customers-btn"
-                  href="#"
-                  aria-label="Read more: Revamping the Membership Model with Triathlon Australia"
-                  >Read more
-                  <span class="arrow-right"
-                    ><img
-                      src="assets/Right.svg"
-                      alt="Arrow pointing right" /></span
-                ></a>
-              </div>
-            </article>
+          <div class="achievement">
+            <img src="assets/achievements/events-icon.svg" alt="" width="48" height="48" loading="lazy" />
+            <div>
+              <p class="card-title">828,867</p>
+              <p class="section-description">Event Bookings</p>
+            </div>
           </div>
-        </section>
+          <div class="achievement">
+            <img src="assets/achievements/payment-icon.svg" alt="" width="48" height="48" loading="lazy" />
+            <div>
+              <p class="card-title">1,926,436</p>
+              <p class="section-description">Payments</p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="split page-pad" id="product">
+        <div class="split-img">
+          <img
+            src="assets/calendar/calender-illustration.svg"
+            alt="Calendar illustration"
+            width="442"
+            height="434"
+            loading="lazy"
+          />
+        </div>
+        <div class="split-content">
+          <h2 class="section-title">
+            How to design your site footer like we did
+          </h2>
+          <p class="section-description">
+            Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed sit
+            amet justo ipsum. Sed accumsan quam vitae est varius fringilla.
+            Pellentesque placerat vestibulum lorem sed porta. Nullam mattis
+            tristique iaculis. Nullam pulvinar sit amet risus pretium auctor.
+            Etiam quis massa pulvinar, aliquam quam vitae, tempus sem. Donec
+            elementum pulvinar odio.
+          </p>
+          <a
+            class="btn-primary"
+            href="#"
+            aria-label="Learn more about designing a site footer"
+            >Learn more</a
+          >
+        </div>
+      </section>
+
+      <section class="customers split page-pad tinted" id="testimonial">
+        <div class="split-img customers-img">
+          <img
+            src="assets/tesla-picture.svg"
+            alt="Tesla car"
+            width="358"
+            height="358"
+            loading="lazy"
+          />
+        </div>
+        <div class="split-content">
+          <p class="section-description">
+            Maecenas dignissim justo eget nulla rutrum molestie. Maecenas
+            lobortis sem dui, vel rutrum risus tincidunt ullamcorper. Proin eu
+            enim metus. Vivamus sed libero ornare, tristique quam in, gravida
+            enim. Nullam ut molestie arcu, at hendrerit elit. Morbi laoreet elit
+            at ligula molestie, nec molestie mi blandit. Suspendisse cursus
+            tellus sed augue ultrices, quis tristique nulla sodales. Suspendisse
+            eget lorem eu turpis vestibulum pretium. Suspendisse potenti.
+            Quisque malesuada enim sapien, vitae placerat ante feugiat eget.
+            Quisque vulputate odio neque, eget efficitur libero condimentum id.
+            Curabitur id nibh id sem dignissim finibus ac sit amet magna.
+          </p>
+          <p class="customers-name">Tim Smith</p>
+          <p class="section-description association">
+            British Dragon Boat Racing Association
+          </p>
+          <div class="customers-frame">
+            <div class="clients-logos customers-logos">
+              <img src="assets/clients_logo/Logo.svg" alt="" width="48" height="48" loading="lazy" />
+              <img src="assets/clients_logo/Logo-1.svg" alt="" width="48" height="48" loading="lazy" />
+              <img src="assets/clients_logo/Logo-2.svg" alt="" width="55" height="48" loading="lazy" />
+              <img src="assets/clients_logo/Logo-3.svg" alt="" width="48" height="48" loading="lazy" />
+              <img src="assets/clients_logo/Logo-4.svg" alt="" width="48" height="48" loading="lazy" />
+              <img src="assets/clients_logo/Logo-5.svg" alt="" width="52" height="48" loading="lazy" />
+            </div>
+            <a class="link-arrow" href="#"
+              >Meet all customers
+              <img class="arrow" src="assets/Right.svg" alt="" width="15" height="8"
+            /></a>
+          </div>
+        </div>
+      </section>
+
+      <section class="updates page-pad stack" id="faq">
+        <div class="section-text">
+          <h2 class="section-title">Caring is the new marketing</h2>
+          <p class="section-description">
+            The Nexcent blog is the best place to read about the latest
+            membership insights, trends and more. See who's joining the
+            community, read about how our community are increasing their
+            membership income and lot's more.
+          </p>
+        </div>
+        <div class="cards">
+          <article class="card update-card">
+            <img
+              src="assets/community-updates/image-18.webp"
+              alt="Blog post image: safeguarding processes with OneRen"
+              width="368"
+              height="286"
+              loading="lazy"
+            />
+            <div class="update-card-text">
+              <h3 class="update-title">
+                Creating Streamlined Safeguarding Processes with OneRen
+              </h3>
+              <a
+                class="link-arrow"
+                href="https://www.youtube.com/"
+                target="_blank"
+                aria-label="Read more: Creating Streamlined Safeguarding Processes with OneRen (opens in a new tab)"
+                >Read more
+                <img class="arrow" src="assets/Right.svg" alt="" width="15" height="8"
+              /></a>
+            </div>
+          </article>
+          <article class="card update-card">
+            <img
+              src="assets/community-updates/image-19.webp"
+              alt="Blog post image: safeguarding responsibilities"
+              width="368"
+              height="286"
+              loading="lazy"
+            />
+            <div class="update-card-text">
+              <h3 class="update-title">
+                What are your safeguarding responsibilities and how can you
+                manage them?
+              </h3>
+              <a
+                class="link-arrow"
+                href="#"
+                aria-label="Read more: What are your safeguarding responsibilities and how can you manage them?"
+                >Read more
+                <img class="arrow" src="assets/Right.svg" alt="" width="15" height="8"
+              /></a>
+            </div>
+          </article>
+          <article class="card update-card">
+            <img
+              src="assets/community-updates/image-20.webp"
+              alt="Blog post image: Triathlon Australia membership model"
+              width="368"
+              height="286"
+              loading="lazy"
+            />
+            <div class="update-card-text">
+              <h3 class="update-title">
+                Revamping the Membership Model with Triathlon Australia
+              </h3>
+              <a
+                class="link-arrow"
+                href="#"
+                aria-label="Read more: Revamping the Membership Model with Triathlon Australia"
+                >Read more
+                <img class="arrow" src="assets/Right.svg" alt="" width="15" height="8"
+              /></a>
+            </div>
+          </article>
+        </div>
       </section>
     </main>
-    <!-- footer -->
+
     <footer>
-      <div class="footer-title-box">
+      <div class="footer-cta page-pad tinted">
         <h2 class="footer-title">
           Pellentesque suscipit <br />
           fringilla libero eu.
         </h2>
-        <a class="demo-btn" href="#" aria-label="Get a demo"
+        <a class="btn-primary" href="#"
           >Get a Demo
-          <span class="arrow-right"
-            ><img
-              src="assets/right-white.svg"
-              alt="Arrow pointing right" /></span
-        ></a>
+          <img class="arrow" src="assets/right-white.svg" alt="" width="15" height="8"
+        /></a>
       </div>
-      <div class="footer-big-box">
+      <div class="footer-main page-pad">
         <div class="company-info">
-          <div class="logo" aria-label="page logo">
-            <img src="assets/logo/logo-white.svg" alt="Nexcent logo" />
-          </div>
-          <div class="company-info-text">
+          <img
+            src="assets/logo/logo-white.svg"
+            alt="Nexcent"
+            width="191"
+            height="30"
+            loading="lazy"
+          />
+          <div>
             <p class="footer-text">Copyright &copy; 2020 Nexcent ltd.</p>
             <p class="footer-text">All rights reserved</p>
           </div>
           <nav class="social-links" aria-label="Social media">
-            <a
-              href="https://www.instagram.com/"
-              target="_blank"
-              aria-label="Instagram (opens in a new tab)"
-              ><img
-                src="assets/footer-social/instagram-icon.svg"
-                alt="Instagram"
+            <a href="https://www.instagram.com/" target="_blank" aria-label="Instagram (opens in a new tab)"
+              ><img src="assets/footer-social/instagram-icon.svg" alt="" width="32" height="32" loading="lazy"
             /></a>
-            <a
-              href="#"
-              target="_blank"
-              aria-label="Dribbble (opens in a new tab)"
-              ><img src="assets/footer-social/social-Icons.svg" alt="Dribbble"
+            <a href="#" target="_blank" aria-label="Dribbble (opens in a new tab)"
+              ><img src="assets/footer-social/social-Icons.svg" alt="" width="32" height="32" loading="lazy"
             /></a>
-            <a
-              href="https://x.com/"
-              target="_blank"
-              aria-label="Twitter (opens in a new tab)"
-              ><img src="assets/footer-social/twitter-icon.svg" alt="Twitter"
+            <a href="https://x.com/" target="_blank" aria-label="Twitter (opens in a new tab)"
+              ><img src="assets/footer-social/twitter-icon.svg" alt="" width="32" height="32" loading="lazy"
             /></a>
-            <a
-              href="https://www.youtube.com/"
-              target="_blank"
-              aria-label="YouTube (opens in a new tab)"
-              ><img src="assets/footer-social/youtube-icon.svg" alt="YouTube"
+            <a href="https://www.youtube.com/" target="_blank" aria-label="YouTube (opens in a new tab)"
+              ><img src="assets/footer-social/youtube-icon.svg" alt="" width="32" height="32" loading="lazy"
             /></a>
           </nav>
         </div>
         <div class="footer-links">
-          <div class="links-col">
+          <nav class="links-col" aria-label="Company links">
             <h3 class="links-col-title">Company</h3>
-            <nav class="links-col-link" aria-label="Company links">
-              <a href="#">About us</a>
-              <a href="#">Blog</a>
-              <a href="#">Contact us</a>
-              <a href="#">Pricing</a>
-              <a href="#">Testimonials</a>
-            </nav>
-          </div>
-          <div class="links-col">
+            <a href="#">About us</a>
+            <a href="#">Blog</a>
+            <a href="#">Contact us</a>
+            <a href="#">Pricing</a>
+            <a href="#">Testimonials</a>
+          </nav>
+          <nav class="links-col" aria-label="Support links">
             <h3 class="links-col-title">Support</h3>
-            <nav class="links-col-link" aria-label="Support links">
-              <a href="#">Help center</a>
-              <a href="#">Terms of service</a>
-              <a href="#">Legal</a>
-              <a href="#">Privacy policy</a>
-              <a href="#">Status</a>
-            </nav>
-          </div>
+            <a href="#">Help center</a>
+            <a href="#">Terms of service</a>
+            <a href="#">Legal</a>
+            <a href="#">Privacy policy</a>
+            <a href="#">Status</a>
+          </nav>
           <div class="links-col">
             <h3 class="links-col-title">Stay up to date</h3>
-            <form
-              class="email-form"
-              action="#"
-              method="POST"
-              aria-label="Newsletter signup"
-            >
+            <form class="email-form" action="#" method="POST" aria-label="Newsletter signup">
               <input
                 class="email-box"
                 type="email"
                 name="email"
-                id="email"
                 placeholder="Your email address"
                 aria-label="Your email address"
+                autocomplete="email"
                 required
               />
-              <button
-                class="send-email"
-                type="submit"
-                aria-label="Subscribe"
-              ></button>
+              <button class="send-email" type="submit" aria-label="Subscribe"></button>
             </form>
           </div>
         </div>
